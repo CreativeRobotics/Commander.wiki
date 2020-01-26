@@ -19,7 +19,7 @@ Returns true if there are more bytes available in the stream.
 
 
 
-#Locking mechanism:
+# Locking mechanism:
 
 
 Commander can be locked and unlocked. If a passphrase is set then it must be used to unlock the command system.
