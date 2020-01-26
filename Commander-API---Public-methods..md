@@ -1,4 +1,6 @@
 
+# Constructor and update
+
 `Commander();`
 
 `Commander(uint16_t reservedBuffer)`
@@ -24,7 +26,7 @@ Returns true if there are more bytes available in the stream.
 
 
 
-# #Locking mechanism:
+# Locking mechanism:
 
 
 Commander can be locked and unlocked. If a passphrase is set then it must be used to unlock the command system.
@@ -107,7 +109,7 @@ Appends a newline to the buffer and processes it. This is used when reading file
 
 
 
-#File streaming and number commands:
+# File streaming and number commands:
 
 `void  startStream()`
 
@@ -130,7 +132,7 @@ Attach a handler function for streaming or number commands. The function must ma
 
 
 
-#Multi command system:
+# Multi command system:
 
 `void   transfer(Commander& Cmdr)`
 
@@ -139,7 +141,7 @@ Attach a handler function for streaming or number commands. The function must ma
 `void   transferBack(const commandList_t *commands, uint32_t size, String newName)`
 
 
-#Streams
+# Streams
 
 `void   attachOutputPort(Stream *oPort)`
 
@@ -172,7 +174,7 @@ Attach a handler function for streaming or number commands. The function must ma
 
 
 
-#Quick set and get system
+# Quick set and get system
 
 `void  quickSetHelp()`
 
@@ -186,7 +188,7 @@ Attach a handler function for streaming or number commands. The function must ma
 
 `void   quickGet(String cmd, float var)`
 
-#Print methods:
+# Print methods:
 These replicate the print and write methods for Stream objects but also handle pre and postfix Strings, and copying to the alt port.
 
 `size_t println()`
@@ -203,7 +205,7 @@ These replicate the print and write methods for Stream objects but also handle p
 
 `size_t write(printType printableVariable, int length)`
 
-#Prefix and Postfix methods
+# Prefix and Postfix methods
 
 `void setPrefix(String prfx)`
 
@@ -220,7 +222,7 @@ These replicate the print and write methods for Stream objects but also handle p
 `bool getAutoFormat()`
 
 
-#Commander settings:
+# Commander settings:
 
 `void printCommandPrompt()`
 
@@ -297,7 +299,7 @@ enable or disable the internal commands
 
 Display internal commande in the help system
 
-#Port settings
+# Port settings
 
 `cmdSettings_t  getSettings()`
 
@@ -310,7 +312,7 @@ Display internal commande in the help system
 `void printDiagnostics()`
 
 
-#Extratcing data from the payload:
+# Extratcing data from the payload:
 
 `bool getInt(iType &myIvar)`
 
