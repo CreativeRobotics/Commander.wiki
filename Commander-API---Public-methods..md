@@ -1,12 +1,12 @@
 
-# Commander V2.0.0 API 
+# Commander V3.0.0 API 
 ## Constructor and update
 
 `Commander();`
 
 `Commander(uint16_t reservedBuffer)`
 
-Constructors. An optional argument can be used to reserve memory for the buffer.
+Constructors. An optional argument can be used to reserve memory for the buffer. The buffer is a String object so the reservedBuffer argument gets used in the String reserve() method.
 
 
 `void   begin(Stream *sPort)`
@@ -22,14 +22,17 @@ Initialise Commander with a Stream object for the input and output ports. Comman
 
 Update the Commander object. Commander will copy any new bytes from the inPort to its buffer and try and handle a command if an end of line character is found.
 
-Returns true if there are more bytes available in the stream.
+If any data has been loaded into the buffer as a pending command, either by the user, or because of a chain command or autochain, Commander will process this data instead of looking in the stream object for new data.
+
+Returns true if there are bytes available in the stream.
 
 
 
 
 ## Locking mechanism:
 
-Commander can be locked and unlocked. If an optional passphrase is set then it must be used to unlock the command system. 
+Commander can be locked and unlocked. If an optional passphrase is set then it must be used to unlock the command system.
+
 There are two lock levels, soft or hard. A soft lock allows internal commands to be used and will print help data.  A hard lock prevents all internal commands except the unlock command.
 HARD_LOCK and SOFT_LOCK are defined as macros for true and false.
 
