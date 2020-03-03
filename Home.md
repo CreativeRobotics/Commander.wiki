@@ -49,7 +49,7 @@ bool endLine()
 
 ***
 
-## File streaming and number commands:
+## File streaming and number commands
 
 void startStream()
 
