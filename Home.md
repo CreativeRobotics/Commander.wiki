@@ -5,7 +5,7 @@ Commander API:
 
 ***
 
-#Constructor and update
+## Constructor and update
 
 Commander()
 
@@ -22,7 +22,7 @@ bool update()
 
 ***
 
-#Locking
+## Locking
 
 void setPassPhrase(String& phrase)
 
@@ -49,7 +49,7 @@ bool endLine()
 
 ***
 
-#File streaming and number commands:
+## File streaming and number commands:
 
 void startStream()
 
@@ -69,7 +69,7 @@ void transferBack(const commandList_t *commands, uint32_t size, String newName)
 
 
 ***
-#Streams
+## Streams
 void attachOutputPort(Stream *oPort)
 
 `Stream* getOutputPort()
@@ -97,7 +97,7 @@ streamType_t getStreamType()
 
 ***
 
-#Quick set and get system
+## Quick set and get system
 
 void quickSetHelp()
 
@@ -113,7 +113,7 @@ void quickGet(String cmd, float var)
 
 
 ***
-#Print methods:
+## Print methods:
 
 size_t println()
 
@@ -132,7 +132,7 @@ size_t write(printType printableVariable, int length)
 
 ***
 
-#Prefix and Postfix methods
+## Prefix and Postfix methods
 
 void setPrefix(String prfx)
 
@@ -149,7 +149,7 @@ bool getAutoFormat()
 
 ***
 
-#Configuration:
+## Configuration:
 
 void printCommandPrompt()
 
@@ -216,7 +216,7 @@ void printDiagnostics()
 
 ***
 
-#Payload processing
+## Payload processing
 
 bool containsTrue()
 
@@ -239,7 +239,7 @@ bool getString(String &myString)
 
 ***
 
-#Help system
+## Help system
 
 uint16_t getCommandListLength()
 
