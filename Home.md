@@ -7,17 +7,12 @@ Commander API:
 
 ## Constructor and update
 
-Commander()
+[Commander()](https://github.com/CreativeRobotics/Commander/wiki/Commander())
 
-Commander(uint16_t reservedBuffer)
+[begin()](https://github.com/CreativeRobotics/Commander/wiki/Begin())
 
-void begin(Stream *sPort)
 
-void begin(Stream *sPort, const commandList_t *commands, uint32_t size)
-
-void begin(Stream *sPort, Stream *oPort, const commandList_t *commands, uint32_t size)
-
-bool update()
+[update()](https://github.com/CreativeRobotics/Commander/wiki/update())
 
 
 ***
