@@ -30,8 +30,6 @@ Commander API:
 
 [setPromptChar(char eol)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-[setDelimiters(char eol)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
 [echo(bool sState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 [printComments(bool cState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
