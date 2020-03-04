@@ -18,132 +18,132 @@ Commander API:
 
 ## Configuration
 
-void setBuffer(uint16_t buffSize)
+[setBuffer()](https://github.com/CreativeRobotics/Commander/wiki/setBuffer())
 
-void printCommandPrompt()
+[printCommandPrompt()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setCommentChar(char cmtChar)
+[setCommentChar(char cmtChar)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setReloadChar(char reloadChar)
+[setReloadChar(char reloadChar)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setEndOfLineChar(char eol)
+[setEndOfLineChar(char eol)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setPromptChar(char eol)
+[setPromptChar(char eol)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setDelimiters(char eol)
+[setDelimiters(char eol)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void echo(bool sState)
+[echo(bool sState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void printComments(bool cState)
+[printComments(bool cState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void echoToAlt(bool sState)
+[echoToAlt(bool sState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void copyRepyAlt(bool sState)
+[copyRepyAlt(bool sState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void commandProcessor(bool state)
+[commandProcessor(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool commandProcessor()
+[commandProcessor()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void stripCR(bool sState)
+[stripCR(bool sState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool stripCR()
+[stripCR()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void multiCommander(bool enable)
+[multiCommander(bool enable)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool multiCommander()
+[multiCommander()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void errorMessages(bool state)
+[errorMessages(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool errorMessages()
+[errorMessages()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void commandPrompt(bool state)
+[commandPrompt(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool commandPrompt()
+[commandPrompt()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void showHelp(bool state)
+[showHelp(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool showHelp()
+[showHelp()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void internalCommands(bool state)
+[internalCommands(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool internalCommands()
+[internalCommands()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void showInternalCommands(bool state)
+[showInternalCommands(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool showInternalCommands()
+[showInternalCommands()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-cmdSettings_t getSettings()
+[cmdSettings_t getSettings()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setSettings(cmdSettings_t newSet)
+[setSettings(cmdSettings_t newSet)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-portSettings_t getPortSettings()
+[portSettings_t getPortSettings()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setPortSettings(portSettings_t newPorts)
+[setPortSettings(portSettings_t newPorts)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void printDiagnostics()
+[printDiagnostics()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void autoChain(bool state)
+[autoChain(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool autoChain()
+[autoChain()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-autoChainErrors(bool state)
+[autoChainErrors(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool autoChainErrors()
+[autoChainErrors()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setPrintDelay(uint8_t dTime)
+[setPrintDelay(uint8_t dTime)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-uint8_t getPrintDelay()
+[getPrintDelay()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setDelimiters(String myDelims)
+[setDelimiters(String myDelims)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-String getDelimiters()
+[getDelimiters()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void addDelimiter(char newDelim)
+[addDelimiter(char newDelim)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 
 ***
 
 ## Payload processing
 
-bool containsTrue()
+[containsTrue()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool containsFalse()
+[containsFalse()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool containsOn()
+[containsOn()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool containsOff()
+[containsOff()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool hasPayload()
+[hasPayload()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-String getPayload()
+[getPayload()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-String getPayloadString()
+[getPayloadString()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool getInt(iType &myIvar)
+[getInt(iType &myIvar)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool getFloat(float &myFloat)
+[getFloat(float &myFloat)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool getDouble(double &myDouble)
+[getDouble(double &myDouble)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool getString(String &myString)
+[getString(String &myString)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 
 ***
 ## Print methods
 
-size_t println()
+[println()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-size_t print(printType printableVariable)
+[print(printType printableVariable)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-size_t print(printType printableVariable, int fmt)
+[print(printType printableVariable, int fmt)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-size_t println(printType printableVariable)
+[println(printType printableVariable)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-size_t println(printType printableVariable, int fmt)
+[println(printType printableVariable, int fmt)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-size_t write(printType printableVariable)
+[write(printType printableVariable)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-size_t write(printType printableVariable, int length)
+[write(printType printableVariable, int length)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 
 ***
@@ -154,133 +154,133 @@ Commander can be locked and unlocked. If an optional passphrase is set then it m
 
 There are two lock levels, soft or hard. A soft lock allows internal commands to be used and will print help data. A hard lock prevents all internal commands except the unlock command. HARD_LOCK and SOFT_LOCK are defined as macros for true and false.
 
-void setPassPhrase(String& phrase)
+[setPassPhrase(String& phrase)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void printPassPhrase()
+[printPassPhrase()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void lock()
+[lock()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void unlock()
+[unlock()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setLockType(bool hlState)
+[setLockType(bool hlState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool isLocked()
+[isLocked()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool getLockType()
+[getLockType()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 
 ***
 
 ## Reloading the buffer
 
-bool feed(Commander& Cmdr)
+[feed(Commander& Cmdr)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool feedString(String newString)
+[feedString(String newString)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void loadString(String newString)
+[loadString(String newString)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool endLine()
+[endLine()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 
 ***
 
 ## Switching between command lists
 
-void attachCommands(const commandList_t *commands, uint32_t size)
+[attachCommands(const commandList_t *commands, uint32_t size)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void transfer(Commander& Cmdr)
+[transfer(Commander& Cmdr)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool transferTo(const commandList_t *commands, uint32_t size, String newName)
+[transferTo(const commandList_t *commands, uint32_t size, String newName)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void transferBack(const commandList_t *commands, uint32_t size, String newName)
+[transferBack(const commandList_t *commands, uint32_t size, String newName)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 
 ***
 
 ## File streaming and number commands
 
-void startStream()
+[startStream()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void stopStream()
+[stopStream()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setStream(bool streamState)
+[setStream(bool streamState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool isStreaming()
+[isStreaming()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void attachSpecialHandler(cmdHandler handler)
+[attachSpecialHandler(cmdHandler handler)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 
 ***
 
 ## Stream objects
 
-void attachOutputPort(Stream *oPort)
+[attachOutputPort(Stream *oPort)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-`Stream* getOutputPort()
+[getOutputPort()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void attachAltPort(Stream *aPort)
+[attachAltPort(Stream *aPort)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-`Stream* getAltPort()
+[getAltPort()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void attachInputPort(Stream *iPort)
+[attachInputPort(Stream *iPort)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-Stream* getInputPort()
+[getInputPort()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void deleteAltPort()
+[deleteAltPort()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void attachDefaultHandler(cmdHandler handler)
+[attachDefaultHandler(cmdHandler handler)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setStreamType(streamType_t newType)
+[setStreamType(streamType_t newType)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-streamType_t getStreamType()
+[getStreamType()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 
 ***
 
 ## Quick set and get system
 
-void quickSetHelp()
+[quickSetHelp()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool quickSet(String cmd, int& var)
+[quickSet(String cmd, int& var)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool quickSet(String cmd, float& var)
+[quickSet(String cmd, float& var)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool quickSet(String cmd, double& var)
+[quickSet(String cmd, double& var)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void quickGet(String cmd, int var)
+[quickGet(String cmd, int var)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void quickGet(String cmd, float var)
+[quickGet(String cmd, float var)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 
 ***
 
 ## Prefix and Postfix methods
 
-void setPrefix(String prfx)
+[setPrefix(String prfx)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void startPrefix()
+[startPrefix()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setPostfix(String pofx)
+[setPostfix(String pofx)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void startFormatting()
+[startFormatting()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void setAutoFormat(bool state)
+[setAutoFormat(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-bool getAutoFormat()
+[getAutoFormat()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 
 ***
 
 ## Help system
 
-uint16_t getCommandListLength()
+[getCommandListLength()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-String getCommandItem(uint16_t commandItem)
+[getCommandItem(uint16_t commandItem)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-uint8_t getInternalCommandLength()
+[getInternalCommandLength()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-String getInternalCommandItem(uint8_t internalItem)
+[getInternalCommandItem(uint8_t internalItem)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void printCommandList()
+[printCommandList()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-void printCommanderVersion()
+[printCommanderVersion()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
