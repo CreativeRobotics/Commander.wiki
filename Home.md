@@ -19,6 +19,10 @@ Commander API:
 
 ## Locking
 
+Commander can be locked and unlocked. If an optional passphrase is set then it must be used to unlock the command system.
+
+There are two lock levels, soft or hard. A soft lock allows internal commands to be used and will print help data. A hard lock prevents all internal commands except the unlock command. HARD_LOCK and SOFT_LOCK are defined as macros for true and false.
+
 void setPassPhrase(String& phrase)
 
 void printPassPhrase()
@@ -33,6 +37,11 @@ bool isLocked()
 
 bool getLockType()
 
+
+***
+
+## Reloading the buffer
+
 bool feed(Commander& Cmdr)
 
 bool feedString(String newString)
@@ -40,6 +49,12 @@ bool feedString(String newString)
 void loadString(String newString)
 
 bool endLine()
+
+void transfer(Commander& Cmdr)
+
+bool transferTo(const commandList_t *commands, uint32_t size, String newName)
+
+void transferBack(const commandList_t *commands, uint32_t size, String newName)
 
 
 ***
@@ -56,15 +71,11 @@ bool isStreaming()
 
 void attachSpecialHandler(cmdHandler handler)
 
-void transfer(Commander& Cmdr)
-
-bool transferTo(const commandList_t *commands, uint32_t size, String newName)
-
-void transferBack(const commandList_t *commands, uint32_t size, String newName)
-
 
 ***
-## Streams
+
+## Stream objects
+
 void attachOutputPort(Stream *oPort)
 
 `Stream* getOutputPort()
