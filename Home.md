@@ -16,7 +16,7 @@ Commander API:
 
 ***
 
-## Configuration:
+## Configuration
 
 void setBuffer(uint16_t buffSize)
 
@@ -129,7 +129,7 @@ bool getString(String &myString)
 
 
 ***
-## Print methods:
+## Print methods
 
 size_t println()
 
