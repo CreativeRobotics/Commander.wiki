@@ -54,34 +54,31 @@ Commander API:
 
 [showInternalCommands()](https://github.com/CreativeRobotics/Commander/wiki/showInternalCommands())
 
+[cmdSettings_t getSettings()](https://github.com/CreativeRobotics/Commander/wiki/getSettings())
 
-[cmdSettings_t getSettings()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[setSettings()](https://github.com/CreativeRobotics/Commander/wiki/setSettings())
 
-[setSettings(cmdSettings_t newSet)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[getPortSettings()](https://github.com/CreativeRobotics/Commander/wiki/getPortSettings())
 
-[portSettings_t getPortSettings()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[setPortSettings()](https://github.com/CreativeRobotics/Commander/wiki/setPortSettings())
 
-[setPortSettings(portSettings_t newPorts)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[printDiagnostics()](https://github.com/CreativeRobotics/Commander/wiki/printDiagnostics())
 
-[printDiagnostics()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[autoChain()](https://github.com/CreativeRobotics/Commander/wiki/autoChain())
 
-[autoChain(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[autoChainErrors()](https://github.com/CreativeRobotics/Commander/wiki/autoChainErrors())
 
-[autoChain()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[setPrintDelay()](https://github.com/CreativeRobotics/Commander/wiki/setPrintDelay())
 
-[autoChainErrors(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[getPrintDelay()](https://github.com/CreativeRobotics/Commander/wiki/getPrintDelay())
 
-[autoChainErrors()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[printDelay()](https://github.com/CreativeRobotics/Commander/wiki/printDelay())
 
-[setPrintDelay(uint8_t dTime)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[setDelimiters(String myDelims)](https://github.com/CreativeRobotics/Commander/wiki/setDelimiters())
 
-[getPrintDelay()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[getDelimiters()](https://github.com/CreativeRobotics/Commander/wiki/getDelimiters())
 
-[setDelimiters(String myDelims)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[getDelimiters()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[addDelimiter(char newDelim)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[addDelimiter(char newDelim)](https://github.com/CreativeRobotics/Commander/wiki/addDelimiter())
 
 
 ***
@@ -131,6 +128,10 @@ Commander has several methods for extracting payload items and it uses an intern
 [getDouble(double &myDouble)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 [getString(String &myString)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+
+chain()
+
+unchain()
 
 
 ***
