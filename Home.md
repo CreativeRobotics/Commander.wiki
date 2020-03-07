@@ -18,6 +18,10 @@ Commander API:
 
 ## Configuration
 
+Commander is highly configurable and included methods of extracting the configuration settings from one Commander object and applying them to another.
+
+Additional configuration methods relating specifically to the stream objects Commander is attached to can be found in the Stream objects section.
+
 [setBuffer()](https://github.com/CreativeRobotics/Commander/wiki/setBuffer())
 
 [printCommandPrompt()](https://github.com/CreativeRobotics/Commander/wiki/printCommandPrompt())
@@ -54,7 +58,7 @@ Commander API:
 
 [showInternalCommands()](https://github.com/CreativeRobotics/Commander/wiki/showInternalCommands())
 
-[cmdSettings_t getSettings()](https://github.com/CreativeRobotics/Commander/wiki/getSettings())
+[getSettings()](https://github.com/CreativeRobotics/Commander/wiki/getSettings())
 
 [setSettings()](https://github.com/CreativeRobotics/Commander/wiki/setSettings())
 
@@ -74,11 +78,11 @@ Commander API:
 
 [printDelay()](https://github.com/CreativeRobotics/Commander/wiki/printDelay())
 
-[setDelimiters(String myDelims)](https://github.com/CreativeRobotics/Commander/wiki/setDelimiters())
+[setDelimiters()](https://github.com/CreativeRobotics/Commander/wiki/setDelimiters())
 
 [getDelimiters()](https://github.com/CreativeRobotics/Commander/wiki/getDelimiters())
 
-[addDelimiter(char newDelim)](https://github.com/CreativeRobotics/Commander/wiki/addDelimiter())
+[addDelimiter()](https://github.com/CreativeRobotics/Commander/wiki/addDelimiter())
 
 
 ***
@@ -101,37 +105,41 @@ This contains three items because the last three words are enclosed in quotes, s
 
 Commander has several methods for extracting payload items and it uses an internal variable to keep track of where it is in the buffer so that repeated calls to these methods can be used to extract items in sequence.
 
-[countItems()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+If autochain is enabled, unprocessed parts of the payload will be reloaded as a new command line and then processed when update() is next called. This allows multiple commands and their payloads to be 'chained' together on a single line. Automatic chaining can be surpressed for specific user commands by calling the unchain() method at the end of the command handler. You can also invoke command chaining when autochain is disabled by calling chain() at the end of specific command handlers.
 
-[getReadIndex()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+Chaining of internal commands will only work when autochain is enabled.
 
-[rewind()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[countItems()](https://github.com/CreativeRobotics/Commander/wiki/countItems())
 
-[containsTrue()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[getReadIndex()](https://github.com/CreativeRobotics/Commander/wiki/getReadIndex())
 
-[containsFalse()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[rewind()](https://github.com/CreativeRobotics/Commander/wiki/rewind())
 
-[containsOn()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[containsTrue()](https://github.com/CreativeRobotics/Commander/wiki/containsTrue())
 
-[containsOff()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[containsFalse()](https://github.com/CreativeRobotics/Commander/wiki/containsFalse())
 
-[hasPayload()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[containsOn()](https://github.com/CreativeRobotics/Commander/wiki/containsOn())
 
-[getPayload()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[containsOff()](https://github.com/CreativeRobotics/Commander/wiki/containsOff())
 
-[getPayloadString()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[hasPayload()](https://github.com/CreativeRobotics/Commander/wiki/hasPayload())
 
-[getInt(iType &myIvar)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[getPayload()](https://github.com/CreativeRobotics/Commander/wiki/getPayload())
 
-[getFloat(float &myFloat)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[getPayloadString()](https://github.com/CreativeRobotics/Commander/wiki/getPayloadString())
 
-[getDouble(double &myDouble)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[getInt()](https://github.com/CreativeRobotics/Commander/wiki/getInt())
 
-[getString(String &myString)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[getFloat()](https://github.com/CreativeRobotics/Commander/wiki/getFloat())
 
-chain()
+[getDouble()](https://github.com/CreativeRobotics/Commander/wiki/getDouble())
 
-unchain()
+[getString()](https://github.com/CreativeRobotics/Commander/wiki/getString())
+
+[chain()](https://github.com/CreativeRobotics/Commander/wiki/chain())
+
+[unchain()](https://github.com/CreativeRobotics/Commander/wiki/unchain())
 
 
 ***
@@ -141,19 +149,11 @@ Commander has a set of print methods which, when called, invoke the same methods
 
 Commander also uses some internal checks to apply prefix and postfix formatting where user sp0ecified tect is applied at the start and end of any line. It relies on the user of its own print methods to correctly apply formatting.
 
-[println()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[println()](https://github.com/CreativeRobotics/Commander/wiki/println())
 
-[print(printType printableVariable)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[print()](https://github.com/CreativeRobotics/Commander/wiki/print())
 
-[print(printType printableVariable, int fmt)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[println(printType printableVariable)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[println(printType printableVariable, int fmt)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[write(printType printableVariable)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[write(printType printableVariable, int length)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[write()](https://github.com/CreativeRobotics/Commander/wiki/write())
 
 
 ***
