@@ -1,4 +1,6 @@
+```c++
 void setCommentChar(char cmtChar)
+```
 
 Set the character used to mark the start of a comment. By default this is the '#' character.
 

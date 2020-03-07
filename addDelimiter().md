@@ -1,4 +1,6 @@
+```c++
 void addDelimiter(char newDelim)
+```
 
 Adds a character to the list of delimiters that are used to mark spaces between items in the payload, and the end of a command.
 
@@ -15,4 +17,6 @@ By default the delimiters are:
 
 Example: Add ~ to the list of delimiters.
 
-`cmd.addDelimiter('~');`
+```c++
+cmd.addDelimiter('~');
+```

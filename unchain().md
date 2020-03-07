@@ -1,4 +1,6 @@
+```c++
 void unchain()
+```
 
 Instructs Commander to break the current command chaining.
 

@@ -1,4 +1,6 @@
+```c++
 update()
+```
 
 Update the Commander object. Commander will copy any new bytes from the inPort to its buffer and try and handle a command if an end of line character is found.
 

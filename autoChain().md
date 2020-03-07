@@ -1,5 +1,8 @@
+```c++
 void autoChain(bool state)
+
 bool autoChain()
+```
 
 Set or read back the auto chain enable bit. When set to true, Commander will automatically attempt to chain commands by reloading any unprocessed payload as a new command line.
 

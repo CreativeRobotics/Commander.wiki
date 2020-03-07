@@ -1,4 +1,6 @@
+```c++
 bool containsOff()
+```
 
 Checks the next item in the payload and returns true if it is the test string 'off' or 'OFF'.
 

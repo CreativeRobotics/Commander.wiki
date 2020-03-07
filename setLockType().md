@@ -1,4 +1,6 @@
+```c++
 void setLockType(bool hlState)
+```
 
 Set the lock type. This does not lock Commander, it just specifies which type of locking system to use, hard or soft.
 

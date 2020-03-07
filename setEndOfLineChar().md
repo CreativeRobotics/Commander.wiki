@@ -1,4 +1,6 @@
+```c++
 void setEndOfLineChar(char eol)
+```
 
 Set the character used to mark the end of a command line. By default this is the newline character.
 

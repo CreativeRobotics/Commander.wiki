@@ -1,4 +1,6 @@
+```c++
 String getPayload()
+```
 
 Returns a String containing the entire payload, including any newline character at the end.
 

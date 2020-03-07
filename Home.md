@@ -1,8 +1,8 @@
 # Welcome to the Commander wiki!
 
-Read the [getting started](https://github.com/CreativeRobotics/Commander/wiki/GettingStarted) page.
+Start with the [getting started](https://github.com/CreativeRobotics/Commander/wiki/GettingStarted) page.
 
-Commander API:
+# Commander API:
 
 
 ***

@@ -1,4 +1,6 @@
+```c++
 void setReloadChar(char reloadChar)
+```
 
 Set the character used to reload the last command. By default this is the '/' character.
 

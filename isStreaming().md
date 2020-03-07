@@ -1,1 +1,5 @@
+```c++
 bool isStreaming()
+```
+
+TBD

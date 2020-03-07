@@ -1,4 +1,6 @@
+```c++
 void chain()
+```
 
 Instructs Commander to reload any unprocessed payload as a new command line for processing on the next call to update()
 

@@ -1,4 +1,6 @@
+```c++
 void setPromptChar(char eol)
+```
 
 Set the character that is printed out when the command prompt is printed. By default this is the '>' character.
 
