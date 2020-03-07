@@ -20,55 +20,40 @@ Commander API:
 
 [setBuffer()](https://github.com/CreativeRobotics/Commander/wiki/setBuffer())
 
-[printCommandPrompt()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[printCommandPrompt()](https://github.com/CreativeRobotics/Commander/wiki/printCommandPrompt())
 
-[setCommentChar(char cmtChar)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[setCommentChar()](https://github.com/CreativeRobotics/Commander/wiki/setCommentChar())
 
-[setReloadChar(char reloadChar)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[setReloadChar()](https://github.com/CreativeRobotics/Commander/wiki/setReloadChar())
 
-[setEndOfLineChar(char eol)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[setEndOfLineChar()](https://github.com/CreativeRobotics/Commander/wiki/setEndOfLineChar())
 
-[setPromptChar(char eol)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[setPromptChar()](https://github.com/CreativeRobotics/Commander/wiki/setPromptChar())
 
-[echo(bool sState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[echo()](https://github.com/CreativeRobotics/Commander/wiki/echo())
 
-[printComments(bool cState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[printComments()](https://github.com/CreativeRobotics/Commander/wiki/printComments())
 
-[echoToAlt(bool sState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[echoToAlt()](https://github.com/CreativeRobotics/Commander/wiki/echoToAlt())
 
-[copyRepyAlt(bool sState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[copyRepyAlt()](https://github.com/CreativeRobotics/Commander/wiki/copyRepyAlt())
 
-[commandProcessor(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[commandProcessor()](https://github.com/CreativeRobotics/Commander/wiki/commandProcessor())
 
-[commandProcessor()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[stripCR()](https://github.com/CreativeRobotics/Commander/wiki/stripCR())
 
-[stripCR(bool sState)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[multiCommander()](https://github.com/CreativeRobotics/Commander/wiki/multiCommander())
 
-[stripCR()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[errorMessages()](https://github.com/CreativeRobotics/Commander/wiki/errorMessages())
 
-[multiCommander(bool enable)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[commandPrompt()](https://github.com/CreativeRobotics/Commander/wiki/commandPrompt())
 
-[multiCommander()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[showHelp()](https://github.com/CreativeRobotics/Commander/wiki/showHelp())
 
-[errorMessages(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[internalCommands()](https://github.com/CreativeRobotics/Commander/wiki/internalCommands())
 
-[errorMessages()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[showInternalCommands()](https://github.com/CreativeRobotics/Commander/wiki/showInternalCommands())
 
-[commandPrompt(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[commandPrompt()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[showHelp(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[showHelp()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[internalCommands(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[internalCommands()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[showInternalCommands(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[showInternalCommands()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 [cmdSettings_t getSettings()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
@@ -103,6 +88,28 @@ Commander API:
 
 ## Payload processing
 
+These methods can be used to query and extract items from the payload. The payload is anything that is found in the buffer after a command has been identified. The command will always be at the start of the buffer and the payload comes after it. The payload can be processed as discrete 'items' and each item is defined as a group of characters that have a delimiter at each end, or a delimiter at the start and an end of line at the end. The exception is when characters are enclosed with quote marks.
+
+Here is an example payload:
+
+Hi my name is bill
+
+It contains five items, so the method countItems() will return 5.
+
+Here is another payload example:
+
+Hi my "name is bill"
+
+This contains three items because the last three words are enclosed in quotes, so countItems() will return 3.
+
+Commander has several methods for extracting payload items and it uses an internal variable to keep track of where it is in the buffer so that repeated calls to these methods can be used to extract items in sequence.
+
+[countItems()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+
+[getReadIndex()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+
+[rewind()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+
 [containsTrue()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 [containsFalse()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
@@ -129,6 +136,10 @@ Commander API:
 ***
 ## Print methods
 
+Commander has a set of print methods which, when called, invoke the same methods for whatever outgoing Stream object is attached to the Commander object. These print methods should always be used within command handler functions to ensure that the command list and its handlers can work transparently with any Stream object. This way the same command list can serve a USB serial port, a Bluetooth SSP connection, and a hardware UART serial port, and all responses to commands sent from any of those streams will be sent back to the stream that the command came from.
+
+Commander also uses some internal checks to apply prefix and postfix formatting where user sp0ecified tect is applied at the start and end of any line. It relies on the user of its own print methods to correctly apply formatting.
+
 [println()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 [print(printType printableVariable)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
@@ -142,6 +153,23 @@ Commander API:
 [write(printType printableVariable)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 [write(printType printableVariable, int length)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+
+
+***
+
+## Prefix and Postfix methods
+
+[setPrefix(String prfx)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+
+[startPrefix()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+
+[setPostfix(String pofx)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+
+[startFormatting()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+
+[setAutoFormat(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+
+[getAutoFormat()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 
 ***
@@ -248,23 +276,6 @@ There are two lock levels, soft or hard. A soft lock allows internal commands to
 [quickGet(String cmd, int var)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 [quickGet(String cmd, float var)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-
-***
-
-## Prefix and Postfix methods
-
-[setPrefix(String prfx)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[startPrefix()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[setPostfix(String pofx)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[startFormatting()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[setAutoFormat(bool state)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
-
-[getAutoFormat()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
 
 ***
