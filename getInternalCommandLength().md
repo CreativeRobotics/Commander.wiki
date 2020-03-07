@@ -1,0 +1,3 @@
+getInternalCommandLength()
+
+more details TBD.

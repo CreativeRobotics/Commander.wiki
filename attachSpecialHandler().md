@@ -1,0 +1,1 @@
+void attachSpecialHandler(cmdHandler handler)
