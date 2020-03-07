@@ -166,7 +166,7 @@ Commander can prefix outgoing data with user defined text, and attach more postf
 
 [startPrefix()](https://github.com/CreativeRobotics/Commander/wiki/startPrefix())
 
-[setPostfix(String pofx)](https://github.com/CreativeRobotics/Commander/wiki/setPostfix())
+[setPostfix()](https://github.com/CreativeRobotics/Commander/wiki/setPostfix())
 
 [startFormatting()](https://github.com/CreativeRobotics/Commander/wiki/startFormatting())
 
@@ -181,7 +181,7 @@ Commander can be locked and unlocked. If an optional passphrase is set then it m
 
 There are two lock levels, soft or hard. A soft lock allows internal commands to be used and will print help data. A hard lock prevents all internal commands except the unlock command. HARD_LOCK and SOFT_LOCK are defined as macros for true and false.
 
-[setPassPhrase(String& phrase)](https://github.com/CreativeRobotics/Commander/wiki/setPassPhrase())
+[setPassPhrase()](https://github.com/CreativeRobotics/Commander/wiki/setPassPhrase())
 
 [printPassPhrase()](https://github.com/CreativeRobotics/Commander/wiki/printPassPhrase())
 
@@ -189,7 +189,7 @@ There are two lock levels, soft or hard. A soft lock allows internal commands to
 
 [unlock()](https://github.com/CreativeRobotics/Commander/wiki/unlock())
 
-[setLockType(bool hlState)](https://github.com/CreativeRobotics/Commander/wiki/setLockType())
+[setLockType()](https://github.com/CreativeRobotics/Commander/wiki/setLockType())
 
 [isLocked()](https://github.com/CreativeRobotics/Commander/wiki/isLocked())
 
@@ -200,11 +200,11 @@ There are two lock levels, soft or hard. A soft lock allows internal commands to
 
 ## Reloading the buffer
 
-[feed(Commander& Cmdr)](https://github.com/CreativeRobotics/Commander/wiki/feed())
+[feed()](https://github.com/CreativeRobotics/Commander/wiki/feed())
 
-[feedString(String newString)](https://github.com/CreativeRobotics/Commander/wiki/feedString())
+[feedString()](https://github.com/CreativeRobotics/Commander/wiki/feedString())
 
-[loadString(String newString)](https://github.com/CreativeRobotics/Commander/wiki/loadString())
+[loadString()](https://github.com/CreativeRobotics/Commander/wiki/loadString())
 
 [endLine()](https://github.com/CreativeRobotics/Commander/wiki/endLine())
 
@@ -221,13 +221,13 @@ Using multiple Commander objects is faster at switching between command lists be
 
 Using a single Commander object is slower because there are a number of things the Commander object must do to initialise a new command list when it is loaded. It also had to dynamically allocate memory for some variables associated with the command list.
 
-[attachCommands(const commandList_t *commands, uint32_t size)](https://github.com/CreativeRobotics/Commander/wiki/tbd)
+[attachCommands()](https://github.com/CreativeRobotics/Commander/wiki/tbd)
 
-[transfer(Commander& Cmdr)](https://github.com/CreativeRobotics/Commander/wiki/transfer())
+[transfer()](https://github.com/CreativeRobotics/Commander/wiki/transfer())
 
-[transferTo(const commandList_t *commands, uint32_t size, String newName)](https://github.com/CreativeRobotics/Commander/wiki/transferTo())
+[transferTo()](https://github.com/CreativeRobotics/Commander/wiki/transferTo())
 
-[transferBack(const commandList_t *commands, uint32_t size, String newName)](https://github.com/CreativeRobotics/Commander/wiki/transferBack())
+[transferBack()](https://github.com/CreativeRobotics/Commander/wiki/transferBack())
 
 
 ***
@@ -240,11 +240,11 @@ Using a single Commander object is slower because there are a number of things t
 
 [stopStream()](https://github.com/CreativeRobotics/Commander/wiki/stopStream())
 
-[setStream(bool streamState)](https://github.com/CreativeRobotics/Commander/wiki/setStream())
+[setStream()](https://github.com/CreativeRobotics/Commander/wiki/setStream())
 
 [isStreaming()](https://github.com/CreativeRobotics/Commander/wiki/isStreaming())
 
-[attachSpecialHandler(cmdHandler handler)](https://github.com/CreativeRobotics/Commander/wiki/attachSpecialHandler())
+[attachSpecialHandler()](https://github.com/CreativeRobotics/Commander/wiki/attachSpecialHandler())
 
 
 ***
@@ -261,11 +261,11 @@ One way the alt port can be used is for debugging so that data going in and out 
 
 [getOutputPort()](https://github.com/CreativeRobotics/Commander/wiki/getOutputPort())
 
-[attachAltPort(Stream *aPort)](https://github.com/CreativeRobotics/Commander/wiki/attachAltPort())
+[attachAltPort()](https://github.com/CreativeRobotics/Commander/wiki/attachAltPort())
 
 [getAltPort()](https://github.com/CreativeRobotics/Commander/wiki/getAltPort())
 
-[attachInputPort(Stream *iPort)](https://github.com/CreativeRobotics/Commander/wiki/attachInputPort())
+[attachInputPort()](https://github.com/CreativeRobotics/Commander/wiki/attachInputPort())
 
 [getInputPort()](https://github.com/CreativeRobotics/Commander/wiki/getInputPort())
 
@@ -288,7 +288,7 @@ The quick set and get system is designed to make it easier to create commsnds fo
 
 [quickSet()](https://github.com/CreativeRobotics/Commander/wiki/quickSet())
 
-[quickGet(String cmd, int var)](https://github.com/CreativeRobotics/Commander/wiki/quickGet())
+[quickGet()](https://github.com/CreativeRobotics/Commander/wiki/quickGet())
 
 ***
 
@@ -298,11 +298,11 @@ Commander has a sophisticated help system that can generate a help file for all 
 
 [getCommandListLength()](https://github.com/CreativeRobotics/Commander/wiki/getCommandListLength())
 
-[getCommandItem(uint16_t commandItem)](https://github.com/CreativeRobotics/Commander/wiki/getCommandItem())
+[getCommandItem()](https://github.com/CreativeRobotics/Commander/wiki/getCommandItem())
 
 [getInternalCommandLength()](https://github.com/CreativeRobotics/Commander/wiki/getInternalCommandLength())
 
-[getInternalCommandItem(uint8_t internalItem)](https://github.com/CreativeRobotics/Commander/wiki/getInternalCommandItem())
+[getInternalCommandItem()](https://github.com/CreativeRobotics/Commander/wiki/getInternalCommandItem())
 
 [printCommandList()](https://github.com/CreativeRobotics/Commander/wiki/printCommandList())
 
