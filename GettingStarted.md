@@ -72,7 +72,7 @@ Adding Commander to your sketch is not quite as simple as a lot of Arduino libra
 
 There are several ways to deal with these two issues. The first involves putting the command handler functions, and the command list, in the sketch before the setup() function.
 
-## Method 1 - put it all before the sketch.
+## Method 1 - put it all at the top of the sketch.
 
 An example file called Template1-SingleTab shows how to do this. Here we put the two command handler functions near the top of the sketch, followed by the command list array. The setup() and loop() functions come afterwards. When Arduino compiles the sketch into machine code, it sees that the command handlers exist, then it recognises them in the command array, then it recognises the command array being used to initialise the Commander object in the setup() function.
 
