@@ -24,13 +24,13 @@ Additional configuration methods relating specifically to the stream objects Com
 
 [printCommandPrompt()](https://github.com/CreativeRobotics/Commander/wiki/printCommandPrompt())
 
-[setCommentChar()](https://github.com/CreativeRobotics/Commander/wiki/setCommentChar())
+[commentChar()](https://github.com/CreativeRobotics/Commander/wiki/commentChar())
 
-[setReloadChar()](https://github.com/CreativeRobotics/Commander/wiki/setReloadChar())
+[reloadChar()](https://github.com/CreativeRobotics/Commander/wiki/reloadChar())
 
-[setEndOfLineChar()](https://github.com/CreativeRobotics/Commander/wiki/setEndOfLineChar())
+[endOfLineChar()](https://github.com/CreativeRobotics/Commander/wiki/endOfLineChar())
 
-[setPromptChar()](https://github.com/CreativeRobotics/Commander/wiki/setPromptChar())
+[promptChar()](https://github.com/CreativeRobotics/Commander/wiki/promptChar())
 
 [echo()](https://github.com/CreativeRobotics/Commander/wiki/echo())
 
@@ -56,13 +56,9 @@ Additional configuration methods relating specifically to the stream objects Com
 
 [showInternalCommands()](https://github.com/CreativeRobotics/Commander/wiki/showInternalCommands())
 
-[getSettings()](https://github.com/CreativeRobotics/Commander/wiki/getSettings())
+[settings()](https://github.com/CreativeRobotics/Commander/wiki/settings())
 
-[setSettings()](https://github.com/CreativeRobotics/Commander/wiki/setSettings())
-
-[getPortSettings()](https://github.com/CreativeRobotics/Commander/wiki/getPortSettings())
-
-[setPortSettings()](https://github.com/CreativeRobotics/Commander/wiki/setPortSettings())
+[portSettings()](https://github.com/CreativeRobotics/Commander/wiki/portSettings())
 
 [printDiagnostics()](https://github.com/CreativeRobotics/Commander/wiki/printDiagnostics())
 
@@ -70,15 +66,9 @@ Additional configuration methods relating specifically to the stream objects Com
 
 [autoChainErrors()](https://github.com/CreativeRobotics/Commander/wiki/autoChainErrors())
 
-[setPrintDelay()](https://github.com/CreativeRobotics/Commander/wiki/setPrintDelay())
-
-[getPrintDelay()](https://github.com/CreativeRobotics/Commander/wiki/getPrintDelay())
-
 [printDelay()](https://github.com/CreativeRobotics/Commander/wiki/printDelay())
 
-[setDelimiters()](https://github.com/CreativeRobotics/Commander/wiki/setDelimiters())
-
-[getDelimiters()](https://github.com/CreativeRobotics/Commander/wiki/getDelimiters())
+[delimiters()](https://github.com/CreativeRobotics/Commander/wiki/setDelimiters())
 
 [addDelimiter()](https://github.com/CreativeRobotics/Commander/wiki/addDelimiter())
 
