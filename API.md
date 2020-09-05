@@ -68,7 +68,9 @@ Additional configuration methods relating specifically to the stream objects Com
 
 [printDelay()](https://github.com/CreativeRobotics/Commander/wiki/printDelay())
 
-[delimiters()](https://github.com/CreativeRobotics/Commander/wiki/setDelimiters())
+[printDelayTime()](https://github.com/CreativeRobotics/Commander/wiki/printDelayTime())
+
+[delimiters()](https://github.com/CreativeRobotics/Commander/wiki/delimiters())
 
 [addDelimiter()](https://github.com/CreativeRobotics/Commander/wiki/addDelimiter())
 
