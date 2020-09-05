@@ -1,8 +1,9 @@
 ```c++
-void setReloadChar(char reloadChar)
+Commander& reloadChar(char reloadChar)
+char reloadChar()
 ```
 
-Set the character used to reload the last command. By default this is the '/' character.
+Set or get the character used to reload the last command. By default this is the '/' character.
 
 If this character is found at the start of a line, Commander will reload the buffer and process the last command.
 
