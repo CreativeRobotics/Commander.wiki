@@ -1,5 +1,5 @@
 ```c++
-Commander&endOfLineChar(char eol)
+Commander& endOfLineChar(char eol)
 char endOfLineChar()
 ```
 
